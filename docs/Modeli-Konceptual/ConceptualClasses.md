@@ -1,124 +1,127 @@
-# RentTools - Klasat koncetuale
+# RentTools - Klasat konceptuale
 
-## 1.Costumer
-
-Përfaqëson klientin që përdor sistemin për rezervimet e veglave.
+## 1. Customer
+Përfaqëson klientin që përdor sistemin për rezervimin e veglave.
 
 Atributet:
--CostumerId
--fistName
--lastName
--email
--phoneNumber
+- customerId
+- firstName
+- lastName
+- email
+- phoneNumber
 
-## 2.Tool
+## 2. Tool
 Përfaqëson një lloj vegle që ofrohet për dhënie me qira.
 
 Atributet:
--toolId
--name
--description
--category
--dailyPrice
+- toolId
+- name
+- description
+- category
+- dailyPrice
 
-## 3.ToolUnit
+## 3. ToolUnit
 Përfaqëson një njësi fizike të veglës.
 
 Atributet:
--unitId
--serialNumber
--condition
--status
+- unitId
+- serialNumber
+- condition
+- status
 
 ## 4. Maintenance
 Përfaqëson mirëmbajtjen dhe servisimin e një njësie të veglës.
 
 Atributet:
--maintenanceId
--startDate
--endDate
--description
--cost
--status
+- maintenanceId
+- startDate
+- endDate
+- description
+- cost
+- status
 
-## 5.Reservation
+## 5. Reservation
 Përfaqëson rezervimin e krijuar nga një klient.
 
 Atributet:
--reservationId
--creationId
--startDate
--endDate
--status
+- reservationId
+- creationDate
+- startDate
+- endDate
+- status
 
-## 6.ReservationItem
+## 6. ReservationItem
 Përfaqëson një njësi vegle brenda një rezervimi.
-
-Kjo klasë mundëson rezervimin edisa veglave në një rezervim të vetëm.
-
-Atributet:
--itemId
--dailyPrice
--subtotal
-
-## 7.Rental
-Përfaqëson procesin e dhënjes me qira të veglave të rezervuara.
+Mundëson rezervimin e disa veglave në një rezervim të vetëm.
 
 Atributet:
--rentalId
--pickupDate
--expectedReturnDate
--status
+- itemId
+- dailyPrice
+- subtotal
 
-## 8.Return
-Përfaqëson kthimin e një njësie te veglës dhe kontrollin e gjendjes.
-
-Atributet:
--returnId
--returnDate
--toolConditon
--damageDescription
-  
-## 9.Invoice
-Përfaqëson faturen e krijuar për një qira.
+## 7. Rental
+Përfaqëson procesin e dhënies me qira të veglave të rezervuara.
 
 Atributet:
--invoiceId
--issueDate
--rentalAmount
--lateFee
--damageFee
--totalAmount
--status
+- rentalId
+- pickupDate
+- expectedReturnDate
+- status
 
-## 10.Payment 
-Përfaqëson pagesen e realizuar nga klijenti.
+## 8. Return
+Përfaqëson kthimin e një njësie të veglës dhe kontrollin e gjendjes së saj.
 
 Atributet:
--PaymentId
--paymentDate
--amount
--paymentMethod
--status
+- returnId
+- returnDate
+- toolCondition
+- damageDescription
+
+## 9. Invoice
+Përfaqëson faturën e krijuar për një qira.
+
+Atributet:
+- invoiceId
+- issueDate
+- rentalAmount
+- lateFee
+- damageFee
+- totalAmount
+- status
+
+## 10. Payment
+Përfaqëson pagesën e realizuar nga klienti.
+
+Atributet:
+- paymentId
+- paymentDate
+- amount
+- paymentMethod
+- status
 
 ## Ndarja sipas moduleve
 
 ### Inventory & Availability
--Tool
--ToolUnit
--Maintenance
+- Tool
+- ToolUnit
+- Maintenance
 
-### Booking Menagement
--Costumer
--Reservation
--ReservaionItem
+### Booking Management
+- Customer
+- Reservation
+- ReservationItem
 
 ### Rental & Returns
--Rental
--Return
+- Rental
+- Return
 
 ### Billing & Payments
--InVoice
--Payment
+- Invoice
+- Payment
 
-Mardheniet ndermjet klasave dhe multiplicitetet do te percaktohen ne diagramin konceptual UML.
+## Diagrami konceptual
+
+![Conceptual Model](ConceptualModel.png)
+
+Diagrami paraqet klasat konceptuale, atributet, asociacionet, multiplicitetet, agregimin dhe kompozimin.
+Nuk kemi ndryshuar logjikën e punës së kolegut. Kemi korrigjuar emërtimet, drejtshkrimin dhe formatimin, si dhe kemi lidhur diagramin me dokumentacionin.
