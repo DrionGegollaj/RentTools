@@ -38,6 +38,7 @@ Secili modul zhvillohet duke respektuar strukturën dhe varësitë ndërmjet sht
 - [Klasat konceptuale](docs/Modeli-Konceptual/ConceptualClasses.md)
 - [Diagrami UML](docs/Modeli-Konceptual/ConceptualModel.png)
 - [Dokumenti i modelit konceptual](docs/Modeli-Konceptual/RentTools-ConceptualModel.docx)
+- [Dokumenti i arkitekturës (SAD)](docs/Software-Architecture/README.md)
 
 ## Fazat e projektit
 
