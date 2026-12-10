@@ -1,0 +1,140 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8" pages="2">
+  <diagram name="Page-1" id="3-nLNi61kDztmalFUxBS">
+    <mxGraphModel dx="1042" dy="660" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-91" value="Billing &amp; Payments" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="615" width="239" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-92" value="Inventory &amp; Availability" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="279" y="615" width="292" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-93" value="Booking Management" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="591" y="615" width="256" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-94" value="Rental &amp; Returns" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="867" y="210" width="638" height="785" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-99" target="JYra8cHeuAlYC-PqzZG4-100">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-99" value="RentalUI" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1013" y="260" width="120" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-100" target="JYra8cHeuAlYC-PqzZG4-106">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-100" target="JYra8cHeuAlYC-PqzZG4-105">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-100" target="JYra8cHeuAlYC-PqzZG4-104">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="719" y="477" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-100" target="JYra8cHeuAlYC-PqzZG4-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-100" value="RentalService&#xa;startRental()&#xa;registerReturn()&#xa;rentalStatus()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="986" y="414" width="175" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-120" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-101" target="JYra8cHeuAlYC-PqzZG4-103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-101" value="RentalManager" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="701" width="165" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-102" value="Rental, Return, RentedItem" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1192" y="891" width="257" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-103" value="RentalRepository" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="922" y="891" width="181" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-104" value="BookingService&#xa;getReservation()&#xa;markRented()&#xa;markCompleted()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="626" y="665" width="186" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-105" value="InventoryService&#xa;updateUnitStatus()&#xa;registerReturnedUnit()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="314" y="677" width="222" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-106" value="BillingService&#xa;createInvoice()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="55" y="689" width="169" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="JYra8cHeuAlYC-PqzZG4-121" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.42;entryY=-0.019;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="JYra8cHeuAlYC-PqzZG4-101" target="JYra8cHeuAlYC-PqzZG4-102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="9Y38e6X0ouJ1A2CxH-Wt" name="Page-2">
+    <mxGraphModel dx="1892" dy="-440" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-1" value="Billing &amp; Payments" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="2155" width="239" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-2" value="Inventory &amp; Availability" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="119" y="2155" width="292" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-3" value="Booking Management" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="431" y="2155" width="256" height="201" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-4" value="Rental &amp; Returns" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="707" y="1750" width="638" height="785" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-6" target="bTWr55Yqlj8X8ZtsXa8V-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-6" value="RentalUI" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="853" y="1800" width="120" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-11" target="bTWr55Yqlj8X8ZtsXa8V-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-11" target="bTWr55Yqlj8X8ZtsXa8V-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-11" target="bTWr55Yqlj8X8ZtsXa8V-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="559" y="2017" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-11" target="bTWr55Yqlj8X8ZtsXa8V-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-11" value="RentalService&#xa;startRental()&#xa;registerReturn()&#xa;rentalStatus()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="826" y="1954" width="175" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-13" target="bTWr55Yqlj8X8ZtsXa8V-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-13" value="RentalManager" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1055" y="2241" width="165" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-14" value="Rental, Return, RentedItem" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1032" y="2431" width="257" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-15" value="RentalRepository" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="762" y="2431" width="181" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-16" value="BookingService&#xa;getReservation()&#xa;markRented()&#xa;markCompleted()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="466" y="2205" width="186" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-17" value="InventoryService&#xa;updateUnitStatus()&#xa;registerReturnedUnit()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="154" y="2217" width="222" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-18" value="BillingService&#xa;createInvoice()" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="-105" y="2229" width="169" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="bTWr55Yqlj8X8ZtsXa8V-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.42;entryY=-0.019;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="bTWr55Yqlj8X8ZtsXa8V-13" target="bTWr55Yqlj8X8ZtsXa8V-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
