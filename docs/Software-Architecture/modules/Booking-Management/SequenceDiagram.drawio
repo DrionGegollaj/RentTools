@@ -1,0 +1,178 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="8wMH4euDD7P1_PUTAjLR">
+    <mxGraphModel dx="1427" dy="889" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L2i8N7qWcasTq_56BRbN-1" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;&amp;nbsp;Krijimi i rezervimit online&lt;/span&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;fontStyle=1;fillColor=none;strokeColor=#000000;width=246;height=26;" parent="1" vertex="1">
+          <mxGeometry x="300" y="130" width="1095" height="755" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-2" value="Klienti" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="356" y="178" width="28" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-3" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#808080;edgeStyle=none;entryX=0.044;entryY=1.008;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="246" as="sourcePoint" />
+            <mxPoint x="367.0799999999999" y="837.2719999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-4" value="BookingUI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="465" y="184" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-5" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#808080;edgeStyle=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="234" as="sourcePoint" />
+            <mxPoint x="540" y="865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-6" value="BookingService" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="655" y="184" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-7" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#808080;edgeStyle=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="234" as="sourcePoint" />
+            <mxPoint x="730" y="865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-8" value="AvailabilityService" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="855" y="184" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-9" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#808080;edgeStyle=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="234" as="sourcePoint" />
+            <mxPoint x="930" y="865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-10" value="ReservationManager" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1045" y="184" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-11" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#808080;edgeStyle=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="234" as="sourcePoint" />
+            <mxPoint x="1120" y="865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-12" value="ReservationRepository" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="1225" y="184" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-13" value="" style="html=1;endArrow=none;dashed=1;strokeColor=#808080;edgeStyle=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1300" y="234" as="sourcePoint" />
+            <mxPoint x="1300" y="865" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-16" value="" style="html=1;endArrow=none;dashed=1;edgeStyle=none;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="739" as="sourcePoint" />
+            <mxPoint x="1390" y="739" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-17" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="534" y="314" width="12" height="509" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-18" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="724" y="358" width="12" height="436" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-19" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="1114" y="387" width="12" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-20" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="924" y="490" width="12" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-21" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="924" y="609" width="12" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-22" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="1114" y="638" width="12" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-23" value="" style="html=1;points=[];fillColor=#ffffff;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="1294" y="667" width="12" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-24" value="1: zgjedh veglat&lt;br&gt;dhe datat" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="314" as="sourcePoint" />
+            <mxPoint x="534" y="314" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-25" value="2: createReservation(customerId,&lt;br&gt;toolIds, from, to)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="546" y="358" as="sourcePoint" />
+            <mxPoint x="724" y="358" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-26" value="3: newReservation(customerId, period)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="736" y="387" as="sourcePoint" />
+            <mxPoint x="1114" y="387" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-27" value="4: reservation" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1114" y="416" as="sourcePoint" />
+            <mxPoint x="736" y="416" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-28" value="5: findAvailableUnits(toolId,&lt;br&gt;from, to)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="736" y="490" as="sourcePoint" />
+            <mxPoint x="924" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-29" value="6: njesite e lira" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="924" y="519" as="sourcePoint" />
+            <mxPoint x="736" y="519" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-30" value="7: reserveUnit(unitId,&lt;br&gt;reservationId, from, to)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="736" y="609" as="sourcePoint" />
+            <mxPoint x="924" y="609" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-31" value="8: save(reservation)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="736" y="638" as="sourcePoint" />
+            <mxPoint x="1114" y="638" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-32" value="9: save(reservation)" style="html=1;verticalAlign=bottom;endArrow=block;endFill=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1126" y="667" as="sourcePoint" />
+            <mxPoint x="1294" y="667" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-33" value="10: reservationId" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="724" y="696" as="sourcePoint" />
+            <mxPoint x="546" y="696" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-34" value="11: shfaq konfirmimin" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="534" y="725" as="sourcePoint" />
+            <mxPoint x="370" y="725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-35" value="12: BusinessException" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="724" y="790" as="sourcePoint" />
+            <mxPoint x="546" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-36" value="13: rezervimi refuzohet" style="html=1;verticalAlign=bottom;endArrow=open;endSize=8;dashed=1;edgeStyle=none;labelBackgroundColor=#ffffff;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="534" y="819" as="sourcePoint" />
+            <mxPoint x="370" y="819" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-37" value="per&amp;nbsp; vegelat ee zgjedhura" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="750" y="436" width="202" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="L2i8N7qWcasTq_56BRbN-38" value="ka njesi te lira&amp;nbsp;" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" parent="1" vertex="1">
+          <mxGeometry x="740" y="560.5" width="289" height="16" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

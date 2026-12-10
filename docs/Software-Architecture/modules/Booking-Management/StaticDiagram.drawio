@@ -1,0 +1,101 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="h5KFx-fOcWv4vTJQwwZy">
+    <mxGraphModel dx="1112" dy="608" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XZlCIOZRUQOceW09ChdX-1" parent="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;fontStyle=1;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Booking Management – modeli statik&lt;/span&gt;" vertex="1">
+          <mxGeometry height="16" width="253" x="770" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#666666;" value="" vertex="1">
+          <mxGeometry height="507" width="520" x="598" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="" vertex="1">
+          <mxGeometry height="84" width="490" x="613" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-5" parent="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" value="Presentation" vertex="1">
+          <mxGeometry height="16" width="94" x="619" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="BookingUI&lt;br&gt;(portali online dhe paneli i stafit)" vertex="1">
+          <mxGeometry height="44" width="278" x="719" y="347" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;dashed=1;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="154" width="490" x="613" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-8" parent="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" value="Application" vertex="1">
+          <mxGeometry height="16" width="87" x="619" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;BookingService&lt;/b&gt;&lt;br&gt;+registerCustomer()&lt;br&gt;+createReservation()&lt;br&gt;+cancelReservation()&lt;br&gt;+getReservation()&lt;br&gt;+markRented()&lt;br&gt;+markCompleted()" vertex="1">
+          <mxGeometry height="114" width="166" x="775" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;dashed=1;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="84" width="490" x="613" y="604" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-11" parent="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" value="Domain" vertex="1">
+          <mxGeometry height="16" width="51" x="619" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ReservationManager" vertex="1">
+          <mxGeometry height="30" width="152" x="644" y="642" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Customer, Reservation,&lt;br&gt;ReservationItem, ReservationState" vertex="1">
+          <mxGeometry height="44" width="257" x="814" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;dashed=1;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="70" width="490" x="613" y="713" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-15" parent="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" value="Data Access" vertex="1">
+          <mxGeometry height="16" width="87" x="619" y="717" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="CustomerRepository" vertex="1">
+          <mxGeometry height="30" width="152" x="686" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ReservationRepository" vertex="1">
+          <mxGeometry height="30" width="173" x="856" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(255, 255, 255); text-align: left; white-space: nowrap;&quot;&gt;getReservation(), markRented(),&amp;nbsp;&lt;/span&gt;&lt;div style=&quot;color: rgb(255, 255, 255); text-align: left; white-space: nowrap;&quot;&gt;markCompleted()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="230" x="370" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontStyle=1;align=left;spacingLeft=6;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Rental &amp;amp; Returns&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="136" x="370" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-32" edge="1" parent="1" source="XZlCIOZRUQOceW09ChdX-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XZlCIOZRUQOceW09ChdX-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="RentalService" vertex="1">
+          <mxGeometry height="30" width="210" x="380" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0050ef;strokeColor=#001DBC;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="112" width="226" x="1148" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontStyle=1;align=left;spacingLeft=6;" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;Inventory &amp;amp; Availability&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="196" x="1148" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;AvailabilityService&lt;/b&gt;&lt;br&gt;+findAvailableUnits()&lt;br&gt;+reserveUnit()&lt;br&gt;+releaseReservation()&lt;br&gt;+getDailyPrice()" vertex="1">
+          <mxGeometry height="86" width="206" x="1158" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-36" edge="1" parent="1" source="XZlCIOZRUQOceW09ChdX-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XZlCIOZRUQOceW09ChdX-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-37" edge="1" parent="1" source="XZlCIOZRUQOceW09ChdX-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.003;entryY=0.391;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XZlCIOZRUQOceW09ChdX-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-38" edge="1" parent="1" source="XZlCIOZRUQOceW09ChdX-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XZlCIOZRUQOceW09ChdX-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-39" edge="1" parent="1" source="XZlCIOZRUQOceW09ChdX-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XZlCIOZRUQOceW09ChdX-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="690" />
+              <mxPoint x="942.5" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XZlCIOZRUQOceW09ChdX-40" edge="1" parent="1" source="XZlCIOZRUQOceW09ChdX-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XZlCIOZRUQOceW09ChdX-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
