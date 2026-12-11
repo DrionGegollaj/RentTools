@@ -29,6 +29,8 @@ Atributet:
 - condition
 - status
 
+Atributi condition tregon gjendjen fizike të njësisë (e mirë ose e dëmtuar), ndërsa status tregon disponueshmërinë (e lirë, me qira ose në mirëmbajtje).
+
 ## 4. Maintenance
 Përfaqëson mirëmbajtjen dhe servisimin e një njësie të veglës.
 
@@ -57,7 +59,9 @@ Mundëson rezervimin e disa veglave në një rezervim të vetëm.
 Atributet:
 - itemId
 - dailyPrice
-- subtotal
+- /subtotal
+
+Atributi /subtotal është i derivuar: llogaritet si çmimi ditor herë numri i ditëve të rezervimit.
 
 ## 7. Rental
 Përfaqëson procesin e dhënies me qira të veglave të rezervuara.
@@ -86,8 +90,10 @@ Atributet:
 - rentalAmount
 - lateFee
 - damageFee
-- totalAmount
+- /totalAmount
 - status
+
+Atributi /totalAmount është i derivuar: llogaritet si rentalAmount + lateFee + damageFee.
 
 ## 10. Payment
 Përfaqëson pagesën e realizuar nga klienti.
@@ -124,4 +130,4 @@ Atributet:
 ![Conceptual Model](ConceptualModel.png)
 
 Diagrami paraqet klasat konceptuale, atributet, asociacionet, multiplicitetet, agregimin dhe kompozimin.
-Nuk kemi ndryshuar logjikën e punës së kolegut. Kemi korrigjuar emërtimet, drejtshkrimin dhe formatimin, si dhe kemi lidhur diagramin me dokumentacionin.
+Në diagram, rombi i mbushur paraqet kompozimin (Reservation – ReservationItem), rombi i zbrazët agregimin (Tool – ToolUnit), ndërsa shenja / para emrit të atributit tregon atribut të derivuar.
