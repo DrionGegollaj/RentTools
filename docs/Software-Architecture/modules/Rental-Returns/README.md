@@ -16,8 +16,6 @@ Ky është moduli që bashkëpunon me më shumë module: përdor Booking Managem
 
 ![Diagrami i sekuencës për kthimin e veglës](SequenceDiagram.png)
 
-Diagrami paraqet rrjedhën kryesore në formë të thjeshtuar; ruajtja në RentalRepository paraqitet, ndërsa njoftimi i Booking Management nuk paraqitet si pjesëmarrës i veçantë.
-
 Punonjësi e regjistron kthimin përmes RentalUI, e cila ia kalon kërkesën RentalService. RentalManager e regjistron kthimin te qiraja, llogarit ditët e vonesës dhe e ruan qiranë përmes RentalRepository. Pastaj RentalService e njofton modulin Inventory & Availability për njësinë e kthyer: nëse është e dëmtuar, njësia kalon në mirëmbajtje, përndryshe bëhet sërish e lirë. Kur janë kthyer të gjitha njësitë e qirasë, RentalService i kërkon modulit Billing & Payments të krijojë faturën, duke i dërguar për secilën njësi çmimin ditor, ditët e planifikuara, ditët e vonesës dhe nëse është e dëmtuar. Në fund, punonjësit i shfaqet rezultati i kthimit dhe fatura.
 
 ## DeSCRIPTR
