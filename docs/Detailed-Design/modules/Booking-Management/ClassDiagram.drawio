@@ -1,0 +1,186 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="gJIWGfY3EEmaUFvXB8f1">
+    <mxGraphModel dx="2797" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="myl99SM5QjTj2nZ_YPO--1" value="Booking Management – diagrami i klasave" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="286" width="289" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="710" width="398" height="286" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--3" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;data.booking&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="-140" y="690" width="107" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="306" y="748" width="1298" height="562" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--5" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;domain.booking&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="306" y="728" width="122" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--7" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;application.booking&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="320" y="508" width="159" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--9" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;application.inventory&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="853.5" y="344" width="173" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--11" value="&lt;span style=&quot;font-weight: normal;&quot;&gt;presentation.booking&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;align=left;spacingLeft=6;" vertex="1" parent="1">
+          <mxGeometry x="320" y="310" width="166" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--12" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;BookingUI&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- bookingService: BookingService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ registerCustomer(firstName, lastName, email, phone): String&lt;br&gt;+ reserve(customerId, toolIds, from, to): String&lt;br&gt;+ cancel(reservationId): void&lt;br&gt;+ show(reservationId): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="320" y="330" width="400" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--13" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;AvailabilityService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ findAvailableUnits(toolId, from, to): List&amp;lt;String&amp;gt;&lt;br&gt;+ reserveUnit(unitId, reservationId, from, to): void&lt;br&gt;+ releaseReservation(reservationId): void&lt;br&gt;+ getDailyPrice(toolId): double&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="854" y="364" width="330" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--14" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;BookingService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- manager: ReservationManager&lt;br&gt;- availabilityService: AvailabilityService&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ registerCustomer(firstName, lastName, email, phone): String&lt;br&gt;+ createReservation(customerId, toolIds, from, to): String&lt;br&gt;+ cancelReservation(reservationId): void&lt;br&gt;+ getReservation(reservationId): ReservationDetails&lt;br&gt;+ markRented(reservationId): void&lt;br&gt;+ markCompleted(reservationId): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="320" y="528" width="400" height="172" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--15" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;br&gt;ReservationDetails&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;id: String&lt;br&gt;customerId: String&lt;br&gt;from: LocalDate&lt;br&gt;to: LocalDate&lt;br&gt;status: String&lt;br&gt;total: double&lt;br&gt;items: List&amp;lt;Item&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="854" y="528" width="240" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--16" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;ReservationManager&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- customerRepository: CustomerRepository&lt;br&gt;- reservationRepository: ReservationRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ registerCustomer(firstName, lastName, email, phone): Customer&lt;br&gt;+ findCustomer(customerId): Customer&lt;br&gt;+ newReservation(customerId, period): Reservation&lt;br&gt;+ save(reservation): void&lt;br&gt;+ find(reservationId): Reservation&lt;br&gt;+ cancel(reservationId): void&lt;br&gt;+ startRental(reservationId): void&lt;br&gt;+ complete(reservationId): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="320" y="762" width="400" height="198" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--17" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;Customer&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- id: String&lt;br&gt;- firstName: String&lt;br&gt;- lastName: String&lt;br&gt;- email: String&lt;br&gt;- phone: String&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ fullName(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="780" y="762" width="190" height="138" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--18" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;Reservation&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- id: String&lt;br&gt;- customerId: String&lt;br&gt;- period: DateRange&lt;br&gt;- items: List&amp;lt;ReservationItem&amp;gt;&lt;br&gt;- state: ReservationState&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ addItem(toolId, unitId, dailyPrice): void&lt;br&gt;+ cancel(): void&lt;br&gt;+ startRental(): void&lt;br&gt;+ complete(): void&lt;br&gt;+ total(): double&lt;br&gt;+ getStatus(): String&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="762" width="290" height="218" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--19" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;ReservationItem&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- id: String&lt;br&gt;- toolId: String&lt;br&gt;- unitId: String&lt;br&gt;- dailyPrice: double&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ subtotal(days): double&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="762" width="200" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--20" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;«interface»&lt;/i&gt;&lt;br&gt;ReservationState&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ name(): String&lt;br&gt;+ cancel(r: Reservation): void&lt;br&gt;+ startRental(r: Reservation): void&lt;br&gt;+ complete(r: Reservation): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="764" y="1030" width="290" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--21" target="myl99SM5QjTj2nZ_YPO--20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="1190" />
+              <mxPoint x="909" y="1190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--21" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;ConfirmedState&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1220" width="150" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--22" target="myl99SM5QjTj2nZ_YPO--20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--22" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;ActiveState&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="764" y="1230" width="150" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--23" target="myl99SM5QjTj2nZ_YPO--20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--23" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;CompletedState&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="960" y="1230" width="150" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--24" target="myl99SM5QjTj2nZ_YPO--20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1245" y="1190" />
+              <mxPoint x="909" y="1190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--24" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;CancelledState&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;height:2px;&quot;&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="1220" width="150" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--25" target="myl99SM5QjTj2nZ_YPO--16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--25" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;CustomerRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- customers: Map&amp;lt;String, Customer&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ save(customer): void&lt;br&gt;+ findById(id): Customer&lt;br&gt;+ findByEmail(email): Customer&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="-95" y="743" width="330" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--26" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;ReservationRepository&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- reservations: Map&amp;lt;String, Reservation&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ save(reservation): void&lt;br&gt;+ findById(id): Reservation&lt;br&gt;+ findByCustomer(customerId): List&amp;lt;Reservation&amp;gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="-110" y="880" width="360" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--27" value="" style="html=1;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="448" as="sourcePoint" />
+            <mxPoint x="520" y="528" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--28" value="" style="html=1;endArrow=open;endSize=10;dashed=1;edgeStyle=orthogonalEdgeStyle;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="myl99SM5QjTj2nZ_YPO--15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="574" as="sourcePoint" />
+            <mxPoint x="820" y="605" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--29" value="" style="html=1;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="644" as="sourcePoint" />
+            <mxPoint x="850" y="405" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="800" y="644" />
+              <mxPoint x="800" y="405" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--30" value="" style="html=1;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="520" y="682" as="sourcePoint" />
+            <mxPoint x="520" y="762" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--31" value="" style="html=1;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="789" as="sourcePoint" />
+            <mxPoint x="780" y="789" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--32" value="" style="html=1;endArrow=open;endSize=10;dashed=1;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="762" as="sourcePoint" />
+            <mxPoint x="1070" y="762" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="680" y="740" />
+              <mxPoint x="1070" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--33" value="" style="html=1;endArrow=none;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="970" y="806" as="sourcePoint" />
+            <mxPoint x="1030" y="831" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1000" y="806" />
+              <mxPoint x="1000" y="831" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--34" value="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="976" y="788" width="15" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--35" value="*" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="833" width="21" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--36" value="" style="html=1;startArrow=diamondThin;startFill=1;startSize=14;endArrow=none;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1320" y="831" as="sourcePoint" />
+            <mxPoint x="1390" y="801" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1355" y="831" />
+              <mxPoint x="1355" y="801" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--37" value="1" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1326" y="813" width="15" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--38" value="*" style="text;html=1;align=left;verticalAlign=top;spacing=0;whiteSpace=nowrap;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1354" y="804" width="37" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.999;entryY=0.568;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--18" target="myl99SM5QjTj2nZ_YPO--20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="myl99SM5QjTj2nZ_YPO--53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.002;entryY=0.545;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="myl99SM5QjTj2nZ_YPO--26" target="myl99SM5QjTj2nZ_YPO--16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
