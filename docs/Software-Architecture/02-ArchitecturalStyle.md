@@ -20,31 +20,31 @@ Modulet komunikojnë me njëri-tjetrin vetëm në shtresën e aplikacionit, për
 
 ## 2.3 Vendosja e moduleve në shtresa
 
-Në arkitekturën me shtresa, secili modul kalon nëpër të katër shtresat dhe secili anëtar i grupit i punon pjesët e modulit të vet në çdo shtresë. Më poshtë janë komponentët kryesorë të secilit modul, ndërsa klasat e sakta do t'i përcaktojmë në dizajnin e detajuar.
+Në arkitekturën me shtresa, secili modul kalon nëpër të katër shtresat dhe secili anëtar i grupit i punon pjesët e modulit të vet në çdo shtresë. Në shtresën e domenit, përveç entiteteve, çdo modul ka një klasë menaxhuese (Manager) që i zbaton rregullat e biznesit dhe që e thërret shtresën e të dhënave. Kështu shtresa e aplikacionit nuk e kapërcen shtresën e domenit.
 
-Moduli Inventory & Availability ka InventoryUI në shtresën e prezantimit, InventoryService dhe AvailabilityService në shtresën e aplikacionit, klasat Tool, ToolUnit dhe Maintenance në shtresën e domenit, si dhe ToolRepository dhe MaintenanceRepository në shtresën e qasjes në të dhëna.
+Moduli Inventory & Availability ka InventoryUI në shtresën e prezantimit, InventoryService dhe AvailabilityService në shtresën e aplikacionit, InventoryManager bashkë me klasat Tool, ToolUnit, Maintenance dhe UnitAllocation në shtresën e domenit, si dhe ToolRepository, MaintenanceRepository dhe AllocationRepository në shtresën e qasjes në të dhëna.
 
-Moduli Booking Management ka BookingUI në shtresën e prezantimit, BookingService në shtresën e aplikacionit, klasat Customer, Reservation dhe ReservationItem në shtresën e domenit, si dhe CustomerRepository dhe ReservationRepository në shtresën e qasjes në të dhëna. BookingUI përdoret si në portalin online të klientit, ashtu edhe në panelin e stafit.
+Moduli Booking Management ka BookingUI në shtresën e prezantimit, BookingService në shtresën e aplikacionit, ReservationManager bashkë me klasat Customer, Reservation, ReservationItem dhe gjendjet e rezervimit në shtresën e domenit, si dhe CustomerRepository dhe ReservationRepository në shtresën e qasjes në të dhëna. BookingUI përdoret si në portalin online të klientit, ashtu edhe në panelin e stafit.
 
-Moduli Rental & Returns ka RentalUI në shtresën e prezantimit, RentalService në shtresën e aplikacionit, klasat Rental dhe Return në shtresën e domenit dhe RentalRepository në shtresën e qasjes në të dhëna.
+Moduli Rental & Returns ka RentalUI në shtresën e prezantimit, RentalService në shtresën e aplikacionit, RentalManager bashkë me klasat Rental, Return dhe RentedItem në shtresën e domenit dhe RentalRepository në shtresën e qasjes në të dhëna.
 
-Moduli Billing & Payments ka BillingUI në shtresën e prezantimit, BillingService në shtresën e aplikacionit, klasat Invoice dhe Payment në shtresën e domenit, si dhe InvoiceRepository dhe PaymentRepository në shtresën e qasjes në të dhëna.
+Moduli Billing & Payments ka BillingUI në shtresën e prezantimit, BillingService në shtresën e aplikacionit, InvoiceManager bashkë me klasat Invoice, Payment dhe strategjitë e tarifës së vonesës në shtresën e domenit, si dhe InvoiceRepository dhe PaymentRepository në shtresën e qasjes në të dhëna.
 
-Klasat e shtresës së domenit janë klasat e modelit konceptual, të ndara sipas moduleve.
+Klasat e entiteteve janë klasat e modelit konceptual, të ndara sipas moduleve. Pak klasa të përbashkëta, si DateRange për periudhat dhe BusinessException për shkeljen e rregullave, janë në paketën common dhe i përkasin skeletit të përbashkët të grupit.
 
 ## 2.4 Ndërfaqet ndërmjet moduleve
 
-Këtu janë shërbimet që ofron dhe që kërkon secili modul. Kjo është lista fillestare, ndërsa parakushtet dhe paskushtet e secilit shërbim do t'i shkruajmë te DeSCRIPTR i modulit përkatës.
+Këtu janë shërbimet që ofron dhe që kërkon secili modul. Parakushtet dhe paskushtet e secilit shërbim janë te DeSCRIPTR i modulit përkatës.
 
-Inventory & Availability ofron shërbimet isAvailable(unitId, from, to), findAvailableUnits(toolId, from, to) dhe updateUnitStatus(unitId, status). Ky modul nuk kërkon shërbime nga modulet e tjera.
+Inventory & Availability ofron përmes AvailabilityService shërbimet isAvailable(unitId, from, to), findAvailableUnits(toolId, from, to), reserveUnit(unitId, reservationId, from, to), releaseReservation(reservationId) dhe getDailyPrice(toolId), ndërsa përmes InventoryService ofron updateUnitStatus(unitId, status) dhe registerReturnedUnit(unitId, damaged, date). Ky modul nuk kërkon shërbime nga modulet e tjera.
 
-Booking Management ofron shërbimet createReservation(customerId, items, from, to), cancelReservation(reservationId) dhe getReservation(reservationId). Për të kontrolluar nëse veglat janë të lira, ky modul përdor shërbimet isAvailable dhe findAvailableUnits të modulit Inventory & Availability.
+Booking Management ofron shërbimet registerCustomer(...), createReservation(customerId, toolIds, from, to), cancelReservation(reservationId), getReservation(reservationId), markRented(reservationId) dhe markCompleted(reservationId). Për të gjetur dhe për të zënë njësitë e lira, ky modul përdor shërbimet e AvailabilityService.
 
-Rental & Returns ofron shërbimet startRental(reservationId) dhe registerReturn(rentalId, itemId, condition). Ky modul përdor getReservation nga Booking Management, updateUnitStatus nga Inventory & Availability dhe createInvoice nga Billing & Payments.
+Rental & Returns ofron shërbimet startRental(reservationId, pickupDate) dhe registerReturn(rentalId, itemId, damaged, date). Ky modul përdor getReservation, markRented dhe markCompleted nga Booking Management, updateUnitStatus dhe registerReturnedUnit nga Inventory & Availability, si dhe createInvoice nga Billing & Payments.
 
-Billing & Payments ofron shërbimet createInvoice(rentalId, lateDays, damageFee) dhe registerPayment(invoiceId, amount, method). Të dhënat që i duhen për faturën i merr nga moduli Rental & Returns.
+Billing & Payments ofron shërbimet createInvoice(request), registerPayment(invoiceId, amount, method), getInvoice(invoiceId) dhe changeLateFeePolicy(strategy). Të dhënat për faturën i merr nga moduli Rental & Returns, kur kthehen të gjitha njësitë e një qiraje.
 
-Siç shihet, Booking Management dhe Rental & Returns varen nga Inventory & Availability, Rental & Returns varet edhe nga Booking Management dhe e thërret Billing & Payments për krijimin e faturës. Inventory & Availability nuk varet nga asnjë modul tjetër, dhe nuk kemi varësi rrethore ndërmjet moduleve.
+Siç shihet, Booking Management dhe Rental & Returns varen nga Inventory & Availability, Rental & Returns varet edhe nga Booking Management dhe e thërret Billing & Payments për krijimin e faturës. Inventory & Availability dhe Billing & Payments nuk varen nga asnjë modul tjetër, dhe nuk kemi varësi rrethore ndërmjet moduleve. Ndërmjet moduleve nuk kalojnë objekte të domenit, por vetëm identifikues (p.sh. unitId, reservationId) dhe objekte të thjeshta me të dhëna.
 
 ## 2.5 Pse e zgjodhëm këtë stil
 
